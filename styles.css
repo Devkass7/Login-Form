@@ -62,19 +62,23 @@ body{
 }
 
 .lab-tubes img{
-    width: 400px;
-    
-    
-    
+    width: 450px; 
+   border-radius: 10px;
+    box-shadow: 9px 6px 20px #524D68;
+
+    &:hover{
+        scale: 1.02;
+    }
 
 }
 
 #main{
-    margin-top: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-color: #f3e7e796;
+    padding: 50px 20px;
 }
 
 .hero-section{
@@ -82,13 +86,20 @@ body{
  justify-content: center;
  align-items: center;
  padding: 20px;
- gap: 40px;
+ gap: 10%;
 
 
  .description{
-    width: 30%;
+    width: 40%;
     font-size: 1.5rem;
     line-height: 25px;
+      border-radius: 10px;
+    box-shadow: 9px 6px 20px #524D68;
+    padding: 20px;
+
+    &:hover{
+        scale: 1.02;
+    }
 }
 
 }
