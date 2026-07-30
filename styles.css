@@ -61,14 +61,13 @@ body{
 
 }
 
-.lab-tubes img{
+.lab-tubes img {
     width: 450px; 
    border-radius: 10px;
-    box-shadow: 9px 6px 20px #524D68;
-
     &:hover{
         scale: 1.02;
-    }
+     }
+    
 
 }
 
@@ -79,6 +78,7 @@ body{
     flex-direction: column;
     background-color: #f3e7e796;
     padding: 50px 20px;
+    
 }
 
 .hero-section{
@@ -89,17 +89,23 @@ body{
  gap: 10%;
 
 
- .description{
-    width: 40%;
-    font-size: 1.5rem;
-    line-height: 25px;
-      border-radius: 10px;
-    box-shadow: 9px 6px 20px #524D68;
-    padding: 20px;
+   
 
-    &:hover{
-        scale: 1.02;
-    }
+
+ .description{
+    width: 45%;
+    font-size: 2rem;
+    
+    
 }
 
+}
+
+.form-img img{
+    width: 350px;
+}
+
+#call_to-action{
+    display: flex;
+    flex-direction: column;
 }
