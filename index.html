@@ -26,7 +26,7 @@
     <hero id="main">
         <div class="hero-text">
         <h1>MEDTECH ELITE,</h1>
-        <P><i>Where Standard meets Proffessionalism.</i></P>
+        <P><i>Where Standard meets Professionalism.</i></P>
     </div>
     <div class="hero-section">
         <div class="lab-tubes">
@@ -42,45 +42,67 @@
     </div>
 </hero>
 
-<main id="call-to-action">
-    <div id="container">
-        <h2>Get Tested With Us Today!</h2>
-        <div class="form-img">
-            <img src="images/phlebo.jpg" alt="phlebotomy section">
-        </div>
+<main id="call-to-action">  
+   
+   
+</main>
+    <div id="call-to-action">
+        <h2>Book An Appoint with Us Today</h2>
+    </div>
+   
+    
+    <form action="#">
+<div class="container">
+        <div>
+       <img class="lab" src="images/phlebo.jpg" alt="photo of lab"> 
+    </div>
+   
+<fieldset><legend><h3>REGISTER TODAY</h3></legend>
+<div class="left-right">
+     
+    <div class="right">
+        <label for="fname">
+            FIRST NAME
+            <input type="text" required id="fname">
+        </label>
 
-        <form action="#">
-            <h3>Sign up Today</h3>
-            <div class="right">
-            <label for="fname">FIRST NAME</label>
-            <input type="text" id="fname">
-            
-            <label for="email">EMAIL <span>*</span></label>
-            <input type="email" id="email">
+         <label for="email">
+            EMAIL
+            <input type="email" required id="email">
+        </label>
 
-            <label for="password">PASSWORD <span>*</span></label>
-            <input type="password" id="password">
-         </div>
-
-          <div class="left">
-            <label for="lname">Last Name</label>
-            <input type="text" id="lname">
-            
-            <label for="email">PHONE NUMBER</label>
-            <input type="email" id="email">
-
-            <label for="password">CONFIRM PASSWORD<span>*</span></label>
-            <input type="password" id="password">
-         </div>
-        </form>
+         <label for="password">
+            PASSWORD
+            <input type="password" required id="password">
+        </label>
     </div>
 
-    <button>Create Account</button>
-    <p>Already have an account? <a href="#">Log in</a></p>
-</main>
+    <div class="left">
+        <label for="lname">
+            LAST NAME
+            <input type="text" required id="lname">
+        </label>
 
+         <label for="phone">
+            PHONE NUMBER
+            <input type="tel" required id="phone">
+        </label>
 
+         <label for="confirm-password">
+            CONFIRM PASSWORD
+            <input type="password" required id="confirm-password">
+        </label>
+       
+    </div></fieldset>
 
-
+     
+</div>
+</div>
+</form>
+<div class="submit">
+        <div><button>Create Account</button></div>
+        <div> <p>Already have an account? <a href="#">Log in</a></p></div>
+       
+    </div>
 </body>
 </html>
