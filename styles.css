@@ -25,6 +25,13 @@ body{
         
     }
 
+    display: flex;
+    gap: 10px;
+    color: #5C2C62;
+   font-size: 1.3rem;
+   font-weight: bold;
+    text-shadow: 2px 1px 9px white;
+
 
 }
 
@@ -71,6 +78,10 @@ body{
     flex-direction: column;
     background-color: #f3e7e796;
     padding: 50px 20px;
+
+    h1{
+        font-size: 50px;
+    }
     
 }
 
